@@ -2,7 +2,7 @@
 
 **O que é.** O SafeRoute é um app web (PWA) de navegação a pé e por transporte público pensado para a segurança das mulheres. Em vez de mostrar só a rota mais rápida, mostra até 3 rotas com uma nota de 0 a 100 e explica o motivo da nota (iluminação, movimento de pessoas, tipo de via e ocorrências). Não exige conta e guarda os dados só no aparelho.
 
-Projeto do Grupo 15 da disciplina Interação Humano-Computador (UFABC, profa. Juliana Braga): Bruno Toledo Bispo, Eduardo Dal Molin Morales, João Guilherme de Matos Faria, Julia Muniz Carvalho e Yasmin Monteiro Marques dos Santos.
+Projeto do Grupo 15 da disciplina Interação Humano-Computador (UFABC, profa. Juliana Braga): Bruno Toledo Bispo, Eduardo Dal Molin Morales, João Guilherme de Matos Faria e Julia Muniz Carvalho.
 
 - App publicado: https://juliamunizcarvalh0.github.io/Safe-Route-/
 - Protótipo de design (Figma): https://www.figma.com/design/ecQ5FSuyg8GgQhoMjhkH9R
