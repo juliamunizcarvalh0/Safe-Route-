@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>SafeRoute</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="css/app.css?v=12">
+<link rel="stylesheet" href="css/app.css?v=13">
 </head>
 <body>
 <div id="stage">
@@ -29,8 +29,8 @@
   <div id="device">
     <div id="statusbar" aria-hidden="true"><span id="clock">22:41</span><span class="sb-icons"><i></i><i></i><i></i><b></b></span></div>
     <div id="app">
-      <div id="map" aria-label="Mapa"></div>
-      <div id="screens"></div>
+      <div id="map" role="region" aria-label="Mapa"></div>
+      <main id="screens"></main>
       <nav id="tabbar" aria-label="Navegação principal" hidden></nav>
       <div id="overlay"></div>
       <div id="toast" role="status" aria-live="polite"></div>

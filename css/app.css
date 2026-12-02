@@ -171,8 +171,9 @@ svg.i{display:inline-block;flex:none;stroke:currentColor;fill:none;stroke-width:
 .you.nav::after{inset:12px;border-radius:50%;background:var(--rose);display:block}
 @keyframes pulse{0%{transform:scale(.55);opacity:1}100%{transform:scale(1.25);opacity:0}}
 .leaflet-container{font-family:"DM Sans",sans-serif;background:#EEE6F2}
+.leaflet-control-attribution a{color:#0B5A8F!important;text-decoration:underline!important}
 .leaflet-control-attribution{font-size:9px!important;background:rgba(255,255,255,.7)!important;margin-bottom:0!important}
-.night-map .leaflet-control-attribution{background:rgba(0,0,0,.5)!important;color:#ccc}.night-map .leaflet-control-attribution a{color:#ddd}
+.night-map .leaflet-control-attribution{background:rgba(0,0,0,.5)!important;color:#ccc}.night-map .leaflet-control-attribution a{color:#ddd!important}
 .leaflet-tile-pane{transition:filter .4s}
 .night-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.75)}
 .leaflet-container{background:#E9E5DD}
