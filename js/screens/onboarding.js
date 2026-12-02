@@ -17,9 +17,9 @@ register('welcome', () => ({
   html: `<div class="scroll bar" style="padding-top:4rem;justify-content:center;gap:1.5rem">
     <div class="tile plum" style="width:4.5rem;height:4.5rem;border-radius:1.5rem">${ic('shield', 36)}</div>
     <h1 class="h-l">${T('Chegar em casa com tranquilidade.', 'Chegar em casa com calma.')}</h1>
-    <p class="lead">${T('Rotas a pé pensadas com você: iluminação, movimento, relatos de outras mulheres e uma rede de apoio sempre a um toque.', 'Rotas a pé com mais cuidado e ajuda por perto.')}</p>
+    <p class="lead">${T('Rotas a pé pensadas para você: iluminação, movimento, relatos de outras mulheres e uma rede de apoio sempre a um toque.', 'Rotas a pé com mais cuidado e ajuda por perto.')}</p>
     <div class="stack">
-      ${[['bulb', 'Score de segurança transparente', 'Você vê o porquê de cada nota.'], ['users', 'Feito com mulheres', 'Relatos e feedback ajudam a melhorar o app.'], ['lock', 'Seus dados são seus', 'Tudo fica só no seu aparelho. Você exporta ou apaga quando quiser.']]
+      ${[['bulb', 'Score de segurança transparente', 'Você vê o porquê de cada nota.'], ['users', 'Pensado para mulheres', 'Relatos e sugestões ajudam a melhorar o app.'], ['lock', 'Seus dados são seus', 'Tudo fica só no seu aparelho. Você exporta ou apaga quando quiser.']]
         .map(([i, t, d]) => `<div class="hrow"><div class="tile">${ic(i, 22)}</div><div class="grow"><div class="strong">${t}</div><div class="small">${d}</div></div></div>`).join('')}
     </div></div>
     <div class="bar-fixed"><button class="btn primary" data-next>Começar</button><button class="btn soft" data-skip>Já usei antes · pular</button></div>`,
